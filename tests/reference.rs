@@ -25,6 +25,7 @@ struct Inputs {
 }
 
 #[derive(Deserialize)]
+#[allow(clippy::struct_field_names)]
 struct Outputs {
     gaseous_db: f64,
     cloud_db: f64,
