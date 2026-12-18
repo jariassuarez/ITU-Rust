@@ -1,0 +1,4084 @@
+{
+ "samples": [
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.33917022330667396,
+    "cloud_db": 0.011199850301192063,
+    "rain_db": 0.001648610912783438,
+    "scintillation_db": 0.802174235484346,
+    "total_db": 1.1414473493862238
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.0591212654603645,
+    "cloud_db": 0.0019522625433259547,
+    "rain_db": 0.000262590540729112,
+    "scintillation_db": 0.09772276781998991,
+    "total_db": 0.1568691295013941
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.029560632730182248,
+    "cloud_db": 0.0009761312716629773,
+    "rain_db": 0.00013148014233008178,
+    "scintillation_db": 0.042186155946939155,
+    "total_db": 0.07176132652334016
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.4001520451809189,
+    "cloud_db": 0.05418581903751968,
+    "rain_db": 0.017316776900580203,
+    "scintillation_db": 1.2672369141182156,
+    "total_db": 1.6694045881091357
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.06975109741947493,
+    "cloud_db": 0.009445210609210448,
+    "rain_db": 0.0028886926340800506,
+    "scintillation_db": 0.15328497807240823,
+    "total_db": 0.22353149172210873
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.034875548709737456,
+    "cloud_db": 0.004722605304605223,
+    "rain_db": 0.001503411654785622,
+    "scintillation_db": 0.06575088233171539,
+    "total_db": 0.1009205471167153
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.0371242994609566,
+    "cloud_db": 1.5893850241370417,
+    "rain_db": 6.377812670108111,
+    "scintillation_db": 3.357254055036979,
+    "total_db": 9.682781815766324
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.18078267728232866,
+    "cloud_db": 0.277048064581337,
+    "rain_db": 1.8878770886191958,
+    "scintillation_db": 0.39076074737316263,
+    "total_db": 2.3806906027755717
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.09039133864116432,
+    "cloud_db": 0.13852403229066848,
+    "rain_db": 1.1890287467004224,
+    "scintillation_db": 0.16208680190400837,
+    "total_db": 1.4278024618035363
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 4.611522458038635,
+    "cloud_db": 3.899089426829899,
+    "rain_db": 15.572630199708426,
+    "scintillation_db": 4.35173040322933,
+    "total_db": 24.56360061338146
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.8038413300557272,
+    "cloud_db": 0.6796560700698013,
+    "rain_db": 5.097113616922519,
+    "scintillation_db": 0.4961157150875137,
+    "total_db": 6.601875377843834
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.40192066502786356,
+    "cloud_db": 0.3398280350349006,
+    "rain_db": 3.647022848713121,
+    "scintillation_db": 0.20218507848836073,
+    "total_db": 4.393894960436806
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 5.435847287290473,
+    "cloud_db": 8.67589907351465,
+    "rain_db": 31.371377285905016,
+    "scintillation_db": 5.5089458051165785,
+    "total_db": 45.86025609795145
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.947530615573288,
+    "cloud_db": 1.5123088555117776,
+    "rain_db": 11.008296171903014,
+    "scintillation_db": 0.6121629638427724,
+    "total_db": 13.483091781585177
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.47376530778664394,
+    "cloud_db": 0.7561544277558887,
+    "rain_db": 8.68850461098507,
+    "scintillation_db": 0.24417214837258241,
+    "total_db": 9.921580102548033
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 21.821839057019773,
+    "cloud_db": 22.41045491857225,
+    "rain_db": 63.963442053291054,
+    "scintillation_db": 7.421350237884526,
+    "total_db": 108.51397547930092
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.80379718226883,
+    "cloud_db": 3.9063996874821476,
+    "rain_db": 23.54561599089575,
+    "scintillation_db": 0.788072785665851,
+    "total_db": 31.267122245367307
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.9018985911344148,
+    "cloud_db": 1.9531998437410736,
+    "rain_db": 19.745841939213093,
+    "scintillation_db": 0.30286911154197355,
+    "total_db": 23.60305395201594
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 29.748052504794707,
+    "cloud_db": 37.219179895723585,
+    "rain_db": 87.30182272406333,
+    "scintillation_db": 8.882432553229185,
+    "total_db": 154.58545756233204
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 5.185427222703432,
+    "cloud_db": 6.487730536540992,
+    "rain_db": 32.198170267822924,
+    "scintillation_db": 0.9089214441401282,
+    "total_db": 43.88200406403014
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.5927136113517157,
+    "cloud_db": 3.2438652682704956,
+    "rain_db": 26.480908007809948,
+    "scintillation_db": 0.3392488086999261,
+    "total_db": 32.31942274755767
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 22.480819736799422,
+    "cloud_db": 51.68299676743408,
+    "rain_db": 104.42527384606544,
+    "scintillation_db": 10.130278095173855,
+    "total_db": 178.917435297937
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.9186650834739343,
+    "cloud_db": 9.008939941381069,
+    "rain_db": 38.10996733554449,
+    "scintillation_db": 1.0027979925142323,
+    "total_db": 51.048242068476654
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 43.6,
+    "longitude_deg": 1.44,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.959332541736967,
+    "cloud_db": 4.504469970690534,
+    "rain_db": 30.16801061082481,
+    "scintillation_db": 0.3649919402813066,
+    "total_db": 36.63373417741093
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.35115619475398535,
+    "cloud_db": 0.03595607388518979,
+    "rain_db": 0.022216035117303717,
+    "scintillation_db": 1.4633542554167214,
+    "total_db": 1.815666239482947
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.061210557948449804,
+    "cloud_db": 0.006267556651506783,
+    "rain_db": 0.0013818640270049887,
+    "scintillation_db": 0.17826928591659202,
+    "total_db": 0.23964388425810662
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.0306052789742249,
+    "cloud_db": 0.003133778325753391,
+    "rain_db": 0.0005454105402706642,
+    "scintillation_db": 0.0769574589831507,
+    "total_db": 0.10765063525125952
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.4203036789762345,
+    "cloud_db": 0.17395851377006455,
+    "rain_db": 0.20671461193324947,
+    "scintillation_db": 2.311737835579279,
+    "total_db": 2.763174535229626
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.07326375864149401,
+    "cloud_db": 0.030322966949817398,
+    "rain_db": 0.017908550464798383,
+    "scintillation_db": 0.2796278103076706,
+    "total_db": 0.3570206820276539
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.036631879320747,
+    "cloud_db": 0.015161483474908697,
+    "rain_db": 0.007710452119657857,
+    "scintillation_db": 0.11994505582621326,
+    "total_db": 0.15873815211209633
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.467864501194857,
+    "cloud_db": 5.102572250791875,
+    "rain_db": 36.88317684661808,
+    "scintillation_db": 6.124420095575705,
+    "total_db": 43.89794402949356
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.25586564170911713,
+    "cloud_db": 0.8894369488827115,
+    "rain_db": 8.759844066116305,
+    "scintillation_db": 0.7128394022441709,
+    "total_db": 9.9314412896906
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.12793282085455854,
+    "cloud_db": 0.4447184744413557,
+    "rain_db": 7.593708918465125,
+    "scintillation_db": 0.29568440473521845,
+    "total_db": 8.17179658264422
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.2761667580010485,
+    "cloud_db": 12.517662624574216,
+    "rain_db": 73.0954704260187,
+    "scintillation_db": 7.938578580932537,
+    "total_db": 93.25656906355069
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.2683194362988028,
+    "cloud_db": 2.1819723670187323,
+    "rain_db": 21.21834834233121,
+    "scintillation_db": 0.9050316137541794,
+    "total_db": 24.68613512270146
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.6341597181494013,
+    "cloud_db": 1.090986183509366,
+    "rain_db": 23.167296010525728,
+    "scintillation_db": 0.3688330812682654,
+    "total_db": 24.895245696466155
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 8.786229390080738,
+    "cloud_db": 27.85316407975022,
+    "rain_db": 127.97204262424384,
+    "scintillation_db": 10.049611331520703,
+    "total_db": 164.93516384772315
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.5315406968875809,
+    "cloud_db": 4.855126406486047,
+    "rain_db": 42.118844321179,
+    "scintillation_db": 1.1167290577550775,
+    "total_db": 48.51878374978405
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.7657703484437903,
+    "cloud_db": 2.427563203243023,
+    "rain_db": 55.256825256731716,
+    "scintillation_db": 0.4454273605029468,
+    "total_db": 58.45187853347176
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 27.580891702470947,
+    "cloud_db": 71.9466734985854,
+    "rain_db": 222.791418844545,
+    "scintillation_db": 13.538286286381412,
+    "total_db": 322.6297491373705
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 4.807666203943156,
+    "cloud_db": 12.541131533984931,
+    "rain_db": 79.8218531243754,
+    "scintillation_db": 1.4376298981803155,
+    "total_db": 97.18183853974624
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.4038331019715775,
+    "cloud_db": 6.270565766992465,
+    "rain_db": 117.214580098348,
+    "scintillation_db": 0.5525044106429388,
+    "total_db": 125.89021498478563
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 40.28926134790689,
+    "cloud_db": 119.48870264224601,
+    "rain_db": 285.282785792693,
+    "scintillation_db": 16.20364367271378,
+    "total_db": 445.3849487084467
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.022880995062681,
+    "cloud_db": 20.828253257478035,
+    "rain_db": 103.8042981053049,
+    "scintillation_db": 1.6580862414745605,
+    "total_db": 131.66646129176667
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.51144049753134,
+    "cloud_db": 10.414126628739016,
+    "rain_db": 149.82493091118178,
+    "scintillation_db": 0.6188695247190817,
+    "total_db": 163.75169312080536
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 39.27175387530525,
+    "cloud_db": 165.92343651058388,
+    "rain_db": 331.725052335619,
+    "scintillation_db": 18.4800070899519,
+    "total_db": 537.2632488960073
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 6.8455177560109055,
+    "cloud_db": 28.922360696647686,
+    "rain_db": 120.42266645824868,
+    "scintillation_db": 1.8293391195530158,
+    "total_db": 156.20174835089122
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.16,
+    "longitude_deg": -52.64,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.4227588780054523,
+    "cloud_db": 14.461180348323841,
+    "rain_db": 165.93464857710478,
+    "scintillation_db": 0.6658310444001773,
+    "total_db": 183.81981657206043
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.31813190309050454,
+    "cloud_db": 0.007859558638215053,
+    "rain_db": 0.0003838659049240116,
+    "scintillation_db": 0.4984711656624523,
+    "total_db": 0.8166712265596592
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.05545404461115787,
+    "cloud_db": 0.0013700113415648116,
+    "rain_db": 6.485006068650118e-05,
+    "scintillation_db": 0.06072493958569946,
+    "total_db": 0.11619593390454847
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.02772702230557893,
+    "cloud_db": 0.0006850056707824057,
+    "rain_db": 3.412856121398831e-05,
+    "scintillation_db": 0.026214482339976773,
+    "total_db": 0.053951366690073714
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.37244702283402653,
+    "cloud_db": 0.03802520664403586,
+    "rain_db": 0.0030168642454713114,
+    "scintillation_db": 0.7874611696667025,
+    "total_db": 1.16097701295219
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.06492179381850718,
+    "cloud_db": 0.006628230256388264,
+    "rain_db": 0.0005335534743478306,
+    "scintillation_db": 0.09525130366741608,
+    "total_db": 0.1604419592106805
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.032460896909253585,
+    "cloud_db": 0.0033141151281941314,
+    "rain_db": 0.00029293948795751926,
+    "scintillation_db": 0.040857606127720734,
+    "total_db": 0.0734774157948424
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.7134348263148056,
+    "cloud_db": 1.1153599789254636,
+    "rain_db": 1.5103960909571255,
+    "scintillation_db": 2.0861980704588903,
+    "total_db": 4.0670623142316815
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.12435988437902677,
+    "cloud_db": 0.1944200547885223,
+    "rain_db": 0.3173077572976962,
+    "scintillation_db": 0.2428187750515611,
+    "total_db": 0.6907752012447422
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.06217994218951338,
+    "cloud_db": 0.09721002739426114,
+    "rain_db": 0.1785769991931041,
+    "scintillation_db": 0.1007207580467931,
+    "total_db": 0.35578368047535464
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.5038503354457218,
+    "cloud_db": 2.7362081779389658,
+    "rain_db": 4.0670940948451175,
+    "scintillation_db": 2.7041657919076716,
+    "total_db": 9.82487720638348
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.43644987142948993,
+    "cloud_db": 0.476952512120974,
+    "rain_db": 0.9924735858944194,
+    "scintillation_db": 0.30828636456245295,
+    "total_db": 1.9378670486670087
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.21822493571474494,
+    "cloud_db": 0.23847625606048697,
+    "rain_db": 0.5665915409297757,
+    "scintillation_db": 0.1256378319016883,
+    "total_db": 1.0330371978682495
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.0177861265454267,
+    "cloud_db": 6.088361511427196,
+    "rain_db": 8.801020018572412,
+    "scintillation_db": 3.423259580743946,
+    "total_db": 18.295625911771893
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.5260347826252901,
+    "cloud_db": 1.061271339289384,
+    "rain_db": 2.4033454977437123,
+    "scintillation_db": 0.3803981387881949,
+    "total_db": 4.011471996440329
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.263017391312645,
+    "cloud_db": 0.5306356696446919,
+    "rain_db": 1.3873807688262085,
+    "scintillation_db": 0.1517286021385333,
+    "total_db": 2.187025870231465
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 17.38001129378737,
+    "cloud_db": 15.72666417897089,
+    "rain_db": 19.98153227249777,
+    "scintillation_db": 4.611627923494693,
+    "total_db": 53.38476661751419
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.0295355865454514,
+    "cloud_db": 2.7413381949223954,
+    "rain_db": 5.9762380626429215,
+    "scintillation_db": 0.48970852306235485,
+    "total_db": 11.76085566108323
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.5147677932727255,
+    "cloud_db": 1.3706690974611975,
+    "rain_db": 3.485670604943654,
+    "scintillation_db": 0.1882029020569621,
+    "total_db": 6.374752941140598
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 22.133492194022818,
+    "cloud_db": 26.118771143358863,
+    "rain_db": 28.437213147354974,
+    "scintillation_db": 5.51954464861726,
+    "total_db": 76.96797764849475
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.8581219035391063,
+    "cloud_db": 4.552801797311086,
+    "rain_db": 8.455626645042354,
+    "scintillation_db": 0.5648038938605012,
+    "total_db": 16.878805986119023
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.929060951769553,
+    "cloud_db": 2.2764008986555426,
+    "rain_db": 4.953815209666412,
+    "scintillation_db": 0.21080925021251257,
+    "total_db": 9.162349658368608
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 11.232037139912153,
+    "cloud_db": 36.26883688339053,
+    "rain_db": 34.50768840791872,
+    "scintillation_db": 6.294956017301131,
+    "total_db": 82.28795176755656
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.9578730789966519,
+    "cloud_db": 6.322074834331122,
+    "rain_db": 9.92399112601722,
+    "scintillation_db": 0.6231387922235145,
+    "total_db": 18.21588529274415
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 78.23,
+    "longitude_deg": 15.41,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.9789365394983258,
+    "cloud_db": 3.1610374171655606,
+    "rain_db": 5.827732802810663,
+    "scintillation_db": 0.22680603524940002,
+    "total_db": 9.97056770659793
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.3483214265497629,
+    "cloud_db": 0.01803250867608847,
+    "rain_db": 0.003602037840056562,
+    "scintillation_db": 0.9308099753924683,
+    "total_db": 1.279382790742847
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.060716425291736896,
+    "cloud_db": 0.0031432733745361614,
+    "rain_db": 0.00037724377643500427,
+    "scintillation_db": 0.11339347873082342,
+    "total_db": 0.17416454144924737
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.030358212645868445,
+    "cloud_db": 0.0015716366872680805,
+    "rain_db": 0.0001887477535073781,
+    "scintillation_db": 0.0489510795060178,
+    "total_db": 0.07934093549978705
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.41356218005704004,
+    "cloud_db": 0.08724279571942443,
+    "rain_db": 0.039786593949232535,
+    "scintillation_db": 1.4704495715130983,
+    "total_db": 1.8894884682579942
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.07208863795042415,
+    "cloud_db": 0.015207421320617299,
+    "rain_db": 0.004522597370392876,
+    "scintillation_db": 0.17786558126173785,
+    "total_db": 0.2510451651717677
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.03604431897521207,
+    "cloud_db": 0.0076037106603086485,
+    "rain_db": 0.00234260897075678,
+    "scintillation_db": 0.07629461837335635,
+    "total_db": 0.11298454296071528
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.1792744949604181,
+    "cloud_db": 2.559016278489524,
+    "rain_db": 12.666888290941642,
+    "scintillation_db": 3.895619462856978,
+    "total_db": 16.895636063619207
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.20556108902328943,
+    "cloud_db": 0.4460659289102051,
+    "rain_db": 2.8326240804096394,
+    "scintillation_db": 0.4534226924243491,
+    "total_db": 3.5154553947706964
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.1027805445116447,
+    "cloud_db": 0.2230329644551025,
+    "rain_db": 2.0151475354459736,
+    "scintillation_db": 0.18807885546288916,
+    "total_db": 2.3488494673209295
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 5.472120334227954,
+    "cloud_db": 6.277794972908829,
+    "rain_db": 29.483003276177136,
+    "scintillation_db": 5.0495688970848205,
+    "total_db": 41.587668751194244
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.9538534242684017,
+    "cloud_db": 1.0942917673627675,
+    "rain_db": 7.491631066288298,
+    "scintillation_db": 0.5756722618666515,
+    "total_db": 9.559053564793516
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.4769267121342008,
+    "cloud_db": 0.5471458836813836,
+    "rain_db": 6.119687479021085,
+    "scintillation_db": 0.2346072456675753,
+    "total_db": 7.147886736430737
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 6.54115946013987,
+    "cloud_db": 13.968778252274424,
+    "rain_db": 57.34543153797665,
+    "scintillation_db": 6.392354032915171,
+    "total_db": 78.14129010310775
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.1401992223587223,
+    "cloud_db": 2.434918487708624,
+    "rain_db": 15.91858718954514,
+    "scintillation_db": 0.7103287142681994,
+    "total_db": 19.50744554638073
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.570099611179361,
+    "cloud_db": 1.2174592438543117,
+    "rain_db": 14.465966863955476,
+    "scintillation_db": 0.2833273138983093,
+    "total_db": 16.25608472037574
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 23.95828570092822,
+    "cloud_db": 36.082332521108,
+    "rain_db": 111.53023127921965,
+    "scintillation_db": 8.611429446039578,
+    "total_db": 171.821823156279
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 4.1762043704499945,
+    "cloud_db": 6.289564981890298,
+    "rain_db": 32.93865509056554,
+    "scintillation_db": 0.9144472332624795,
+    "total_db": 43.41508131405592
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.088102185224997,
+    "cloud_db": 3.1447824909451487,
+    "rain_db": 31.715769933481898,
+    "scintillation_db": 0.3514368547268364,
+    "total_db": 36.950426020550246
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 33.44650214929204,
+    "cloud_db": 59.92537099492287,
+    "rain_db": 149.1554976262598,
+    "scintillation_db": 10.306809244882384,
+    "total_db": 242.78125784026332
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 5.830109474265386,
+    "cloud_db": 10.44568043698295,
+    "rain_db": 44.37302090710799,
+    "scintillation_db": 1.0546750439359749,
+    "total_db": 60.6589554998835
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.9150547371326927,
+    "cloud_db": 5.222840218491474,
+    "rain_db": 41.60172257907367,
+    "scintillation_db": 0.3936503583753714,
+    "total_db": 49.74127219901799
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 27.872719889510126,
+    "cloud_db": 83.21308433165505,
+    "rain_db": 176.77697552190074,
+    "scintillation_db": 11.754757866031769,
+    "total_db": 288.12837411270766
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 4.85853520873536,
+    "cloud_db": 14.504996342497826,
+    "rain_db": 52.19866332176535,
+    "scintillation_db": 1.1636055278841027,
+    "total_db": 71.57234330294006
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.87,
+    "longitude_deg": 151.21,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.4292676043676797,
+    "cloud_db": 7.252498171248912,
+    "rain_db": 46.80137220714457,
+    "scintillation_db": 0.42352162899692386,
+    "total_db": 56.484797140710135
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.3517214154568482,
+    "cloud_db": 0.03244878664490243,
+    "rain_db": 0.018924526031658926,
+    "scintillation_db": 1.42525709944598,
+    "total_db": 1.777904088460742
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.06130908240879853,
+    "cloud_db": 0.005656196202593525,
+    "rain_db": 0.0012987693193506468,
+    "scintillation_db": 0.17362820002421997,
+    "total_db": 0.23507652294085557
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.030654541204399262,
+    "cloud_db": 0.002828098101296762,
+    "rain_db": 0.0005108528104558986,
+    "scintillation_db": 0.07495393843633813,
+    "total_db": 0.10568281241138805
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.4214850624229907,
+    "cloud_db": 0.15698996270875393,
+    "rain_db": 0.17406428357166617,
+    "scintillation_db": 2.2515537505844616,
+    "total_db": 2.6972467383792527
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.07346968734503766,
+    "cloud_db": 0.027365153607617213,
+    "rain_db": 0.015898531055411974,
+    "scintillation_db": 0.2723479433420229,
+    "total_db": 0.34923253591832126
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.03673484367251882,
+    "cloud_db": 0.013682576803808605,
+    "rain_db": 0.006947119251265431,
+    "scintillation_db": 0.11682239056398032,
+    "total_db": 0.15536475261797783
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.4825390457479066,
+    "cloud_db": 4.604848650462471,
+    "rain_db": 31.364502623569702,
+    "scintillation_db": 5.964976142241898,
+    "total_db": 37.94313656488128
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.2584235833691264,
+    "cloud_db": 0.8026780087432162,
+    "rain_db": 7.885562932676885,
+    "scintillation_db": 0.6942812480659449,
+    "total_db": 8.974360544338065
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.12921179168456318,
+    "cloud_db": 0.401339004371608,
+    "rain_db": 6.566327810047278,
+    "scintillation_db": 0.2879865182913746,
+    "total_db": 7.102827573434502
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.359177122317767,
+    "cloud_db": 11.296643929886455,
+    "rain_db": 63.030929544933684,
+    "scintillation_db": 7.731904588449666,
+    "total_db": 82.08782308368706
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.2827890962143575,
+    "cloud_db": 1.9691347845301563,
+    "rain_db": 19.02617789069675,
+    "scintillation_db": 0.8814699024187201,
+    "total_db": 22.296597497344642
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.6413945481071787,
+    "cloud_db": 0.9845673922650781,
+    "rain_db": 20.01700597461615,
+    "scintillation_db": 0.3592308326177876,
+    "total_db": 21.64604000275835
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 8.904585384637464,
+    "cloud_db": 25.136264362320947,
+    "rain_db": 111.61767334126124,
+    "scintillation_db": 9.78797843646123,
+    "total_db": 146.00835630034885
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.5521715061160395,
+    "cloud_db": 4.381539580799146,
+    "rain_db": 37.719881514712974,
+    "scintillation_db": 1.087655987490052,
+    "total_db": 43.667639612368355
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.7760857530580196,
+    "cloud_db": 2.1907697903995724,
+    "rain_db": 47.60402004975051,
+    "scintillation_db": 0.43383104637470177,
+    "total_db": 50.57276540744374
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 27.817152339566103,
+    "cloud_db": 64.92873125193076,
+    "rain_db": 198.15163057906986,
+    "scintillation_db": 13.185828771518105,
+    "total_db": 291.2277498133997
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 4.8488491465592825,
+    "cloud_db": 11.317823595850221,
+    "rain_db": 72.1419580834843,
+    "scintillation_db": 1.4002024534884767,
+    "total_db": 88.32037557846861
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 2.424424573279641,
+    "cloud_db": 5.65891179792511,
+    "rain_db": 102.02109057262058,
+    "scintillation_db": 0.5381204385945625,
+    "total_db": 110.10577153795667
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 40.72568277306504,
+    "cloud_db": 107.83333661218958,
+    "rain_db": 256.09342595088975,
+    "scintillation_db": 15.781795895247278,
+    "total_db": 404.9944758247389
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.098954261983982,
+    "cloud_db": 18.79658909078725,
+    "rain_db": 94.32691136251074,
+    "scintillation_db": 1.6149194075240156,
+    "total_db": 120.23398119661685
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.5494771309919906,
+    "cloud_db": 9.398294545393624,
+    "rain_db": 131.49236850921662,
+    "scintillation_db": 0.6027577946158011,
+    "total_db": 144.4414295375318
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 39.91446308992751,
+    "cloud_db": 149.73865633696485,
+    "rain_db": 299.1158505382794,
+    "scintillation_db": 17.998896169721707,
+    "total_db": 489.1296994806215
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 6.957549353953239,
+    "cloud_db": 26.101167622169008,
+    "rain_db": 109.68965732737816,
+    "scintillation_db": 1.7817138657889204,
+    "total_db": 142.76006275034845
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.0,
+    "longitude_deg": 0.0,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 3.4787746769766192,
+    "cloud_db": 13.050583811084502,
+    "rain_db": 146.3750245524883,
+    "scintillation_db": 0.6484967119548517,
+    "total_db": 162.90570198250023
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -77.39807723535797,
+    "longitude_deg": -72.779180224527,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.2042716786134824,
+    "cloud_db": 0.0009859507727691165,
+    "rain_db": 0.00032532662772787133,
+    "scintillation_db": 0.2981620153845391,
+    "total_db": 0.5024365773970099
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 36.9903512456187,
+    "longitude_deg": -172.24332463797288,
+    "frequency_ghz": 80.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 17.134168744865576,
+    "cloud_db": 76.10845295381232,
+    "rain_db": 172.1659638579211,
+    "scintillation_db": 9.19897066431968,
+    "total_db": 265.57894551525646
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -37.672699113402246,
+    "longitude_deg": -130.2578951964884,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.551771024321247,
+    "cloud_db": 0.9595041119401617,
+    "rain_db": 4.3178074957412225,
+    "scintillation_db": 0.2991982475821493,
+    "total_db": 5.837557379815093
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -39.30258639085999,
+    "longitude_deg": 44.40207536536343,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 6.2756809604637835,
+    "cloud_db": 17.866717018828368,
+    "rain_db": 49.238372913256214,
+    "scintillation_db": 7.286520083208551,
+    "total_db": 73.77521036412823
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -52.40802066087676,
+    "longitude_deg": -113.31052160464843,
+    "frequency_ghz": 38.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.5542413752236778,
+    "cloud_db": 1.934620581350736,
+    "rain_db": 0.9438032423966347,
+    "scintillation_db": 0.17748047956020274,
+    "total_db": 3.4381316348801287
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 29.121177989753605,
+    "longitude_deg": -23.89482128622126,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.033604447220893424,
+    "cloud_db": 0.0012345967737789267,
+    "rain_db": 0.0034422701769944225,
+    "scintillation_db": 0.10663190276415117,
+    "total_db": 0.14033886421737413
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 52.3688933612556,
+    "longitude_deg": -24.86966188015154,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.03142000363654416,
+    "cloud_db": 0.0018769660997148923,
+    "rain_db": 8.966521335665685e-05,
+    "scintillation_db": 0.0427984359527008,
+    "total_db": 0.07426360010928423
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 17.53222603979259,
+    "longitude_deg": 135.5901017546858,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 1.1663982870965244,
+    "cloud_db": 4.2364227167146,
+    "rain_db": 25.57414548480397,
+    "scintillation_db": 5.751534038451816,
+    "total_db": 31.526736234702774
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -79.44030274264868,
+    "longitude_deg": 61.05683809520778,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.3236633156849057,
+    "cloud_db": 0.0,
+    "rain_db": 4.816477245652443e-11,
+    "scintillation_db": 1.4371854667271116,
+    "total_db": 1.7608487824120171
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -18.610815057420965,
+    "longitude_deg": 88.09000479421309,
+    "frequency_ghz": 80.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 19.888675854470858,
+    "cloud_db": 68.0703666572513,
+    "rain_db": 40.559365258394855,
+    "scintillation_db": 4.320301437919815,
+    "total_db": 128.60428494801198
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 6.988791543588306,
+    "longitude_deg": 175.1706045311218,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.519312206165316,
+    "cloud_db": 33.854222067858565,
+    "rain_db": 174.3521624532351,
+    "scintillation_db": 6.893105981349309,
+    "total_db": 215.8397707920076
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 1.3307303752854551,
+    "longitude_deg": -140.91280373431394,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 41.85993776801215,
+    "cloud_db": 95.72486859210734,
+    "rain_db": 268.1542937459412,
+    "scintillation_db": 15.752492017577216,
+    "total_db": 406.07990672716153
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -2.7118074934587924,
+    "longitude_deg": 84.94791537207055,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.134163888580468,
+    "cloud_db": 0.47930148178273346,
+    "rain_db": 17.338650797329343,
+    "scintillation_db": 0.37419153422752505,
+    "total_db": 17.95604489831125
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 0.3678383860786312,
+    "longitude_deg": 150.7750907444663,
+    "frequency_ghz": 23.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 20.64394959088345,
+    "cloud_db": 19.77324512490576,
+    "rain_db": 133.37123077503156,
+    "scintillation_db": 10.32391445438739,
+    "total_db": 174.13601358224423
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 12.245565096913225,
+    "longitude_deg": 126.13958896671261,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 2.6204056934309823,
+    "cloud_db": 7.5029872226786365,
+    "rain_db": 118.82058849423716,
+    "scintillation_db": 0.8465904017628852,
+    "total_db": 128.94681820172522
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 25.502057708478304,
+    "longitude_deg": -43.94426237813988,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.04173097756571661,
+    "cloud_db": 0.0064828494767775946,
+    "rain_db": 0.019268091507228507,
+    "scintillation_db": 0.17244451595066917,
+    "total_db": 0.2160875720582174
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 44.39397952740194,
+    "longitude_deg": -71.85500563447452,
+    "frequency_ghz": 80.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 3.7297550226954073,
+    "cloud_db": 13.619942880070326,
+    "rain_db": 38.448837630770456,
+    "scintillation_db": 1.0063353005896727,
+    "total_db": 55.8082593658822
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 53.06787994471563,
+    "longitude_deg": 98.62491489720196,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 1.1726762934120816,
+    "cloud_db": 1.8816860378914337,
+    "rain_db": 2.7700219003354785,
+    "scintillation_db": 0.0923950994006613,
+    "total_db": 5.825301745450589
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 80.8951109982398,
+    "longitude_deg": 93.89536256546631,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.03390697218861336,
+    "cloud_db": 0.002111256902902167,
+    "rain_db": 1.7760160185322966e-05,
+    "scintillation_db": 0.021832053062504873,
+    "total_db": 0.05584258830895396
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 79.54776666428677,
+    "longitude_deg": 64.22443282178614,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.6581520551245765,
+    "cloud_db": 0.9766721885425591,
+    "rain_db": 0.21808155038440627,
+    "scintillation_db": 1.0754117906846534,
+    "total_db": 2.265618078474226
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -24.9972859965769,
+    "longitude_deg": 144.32304573516973,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 547.8674046432479,
+    "cloud_db": 21.78959127056793,
+    "rain_db": 135.9609429914353,
+    "scintillation_db": 2.90783978894305,
+    "total_db": 705.6447369574483
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -39.09005889628699,
+    "longitude_deg": 110.79794510648236,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.031365905424455914,
+    "cloud_db": 0.0011442236153611778,
+    "rain_db": 0.0007603809783599606,
+    "scintillation_db": 0.06843100124216504,
+    "total_db": 0.09982340647192052
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 5.425654467151119,
+    "longitude_deg": -51.45173776508008,
+    "frequency_ghz": 23.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 19.769812991789365,
+    "cloud_db": 17.752874716012496,
+    "rain_db": 22.497283607140172,
+    "scintillation_db": 5.5802147198037995,
+    "total_db": 60.40494608321619
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -73.05267737351211,
+    "longitude_deg": -110.21492225958619,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.2532305508444422,
+    "cloud_db": 0.0143706731823589,
+    "rain_db": 0.005950970475011341,
+    "scintillation_db": 0.6352727925956946,
+    "total_db": 0.8888282932989522
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 25.208632054906047,
+    "longitude_deg": -41.71313244724212,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.16123561898655708,
+    "cloud_db": 0.22603799635204966,
+    "rain_db": 2.2750793430627017,
+    "scintillation_db": 0.5462824568570718,
+    "total_db": 2.7213161779125694
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -36.88817639045289,
+    "longitude_deg": 30.133064791668886,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.7148175300582099,
+    "cloud_db": 1.573505912169222,
+    "rain_db": 16.12658298835631,
+    "scintillation_db": 3.3268823186771965,
+    "total_db": 18.72485065187212
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -33.800709808561216,
+    "longitude_deg": 20.277182968317362,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 26.08979520327628,
+    "cloud_db": 27.21841939199098,
+    "rain_db": 183.56711953891923,
+    "scintillation_db": 12.23057421746266,
+    "total_db": 237.22986806506898
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 46.79318503268428,
+    "longitude_deg": 15.449871780886895,
+    "frequency_ghz": 38.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.0163682420048599,
+    "cloud_db": 2.488819600164144,
+    "rain_db": 45.5733586471952,
+    "scintillation_db": 0.9244325062351924,
+    "total_db": 49.087435978633366
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 44.732425020140795,
+    "longitude_deg": -141.70124310491624,
+    "frequency_ghz": 14.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.12953868776626254,
+    "cloud_db": 0.4077079255977535,
+    "rain_db": 1.287546568541226,
+    "scintillation_db": 0.2020405268575319,
+    "total_db": 1.8367903313124845
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 51.176925384964534,
+    "longitude_deg": 0.9617688512635993,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.6031067141775769,
+    "cloud_db": 1.195871060013824,
+    "rain_db": 3.4504873001540615,
+    "scintillation_db": 1.9326800606859937,
+    "total_db": 5.635392301072981
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -25.56338557530662,
+    "longitude_deg": 74.71206171181495,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.030563933874141067,
+    "cloud_db": 0.0014707823412548054,
+    "rain_db": 0.00040923811377601533,
+    "scintillation_db": 0.06671776590348406,
+    "total_db": 0.09730818279540346
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 68.15824812669095,
+    "longitude_deg": 112.0155472753994,
+    "frequency_ghz": 6.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.3146971387321912,
+    "cloud_db": 0.22454160340119692,
+    "rain_db": 0.6926235750465524,
+    "scintillation_db": 1.0426312548010013,
+    "total_db": 1.7033194408881815
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -10.128778505190027,
+    "longitude_deg": -103.66354254828104,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.5984557764333633,
+    "cloud_db": 0.16165872890976338,
+    "rain_db": 3.565343349752904,
+    "scintillation_db": 0.17104582231408433,
+    "total_db": 4.32938075124684
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 20.092929182758596,
+    "longitude_deg": 155.4213333845605,
+    "frequency_ghz": 38.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 1.0610504597336237,
+    "cloud_db": 4.367184252235518,
+    "rain_db": 11.63683951993531,
+    "scintillation_db": 0.4601671014775863,
+    "total_db": 17.07168850640407
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -41.97501926622943,
+    "longitude_deg": -45.97498409888348,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.04299258961165745,
+    "cloud_db": 0.0024211305698367334,
+    "rain_db": 3.20134159476672e-05,
+    "scintillation_db": 0.04914572534095671,
+    "total_db": 0.09219950208037209
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -3.0979302050482715,
+    "longitude_deg": 169.24663146393613,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 5.002660538009805,
+    "cloud_db": 13.642741543576358,
+    "rain_db": 23.154971047098105,
+    "scintillation_db": 0.907843039655803,
+    "total_db": 41.811570205243
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -75.74144278361146,
+    "longitude_deg": 41.495457753219426,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.017865817709532397,
+    "cloud_db": 0.0,
+    "rain_db": 4.8520662691805564e-27,
+    "scintillation_db": 0.036479265628326894,
+    "total_db": 0.05434508333785929
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 3.0611122539243922,
+    "longitude_deg": 100.51867702579312,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.22046332540527816,
+    "cloud_db": 0.022738764099412754,
+    "rain_db": 0.013351340309455124,
+    "scintillation_db": 0.8706770503676997,
+    "total_db": 1.0918880333825314
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -58.08436190380445,
+    "longitude_deg": -70.86181940488278,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.47570281661288183,
+    "cloud_db": 1.285809033995902,
+    "rain_db": 1.0029488673955547,
+    "scintillation_db": 0.211251994116223,
+    "total_db": 2.7741893047610953
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 9.262294544065796,
+    "longitude_deg": -76.63720759664898,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 14.405420900768497,
+    "cloud_db": 44.394695114927224,
+    "rain_db": 239.9312368213854,
+    "scintillation_db": 6.186933810970671,
+    "total_db": 298.7986587272576
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 65.35940010679641,
+    "longitude_deg": 64.56651272263355,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 6.855771184968339,
+    "cloud_db": 17.651102391228342,
+    "rain_db": 36.026344984065666,
+    "scintillation_db": 4.42918948619206,
+    "total_db": 60.71564563925993
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -72.92824144919734,
+    "longitude_deg": 56.31159266842792,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.07086686469799985,
+    "cloud_db": 0.0,
+    "rain_db": 2.755771223731545e-13,
+    "scintillation_db": 0.10656541705863998,
+    "total_db": 0.17743228175663983
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 47.18422940801082,
+    "longitude_deg": 167.07649927021305,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.7984162913521411,
+    "cloud_db": 3.5585437466351486,
+    "rain_db": 2.399733372953505,
+    "scintillation_db": 0.21733949578694955,
+    "total_db": 6.760656029088505
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 22.039492356575536,
+    "longitude_deg": 43.228706682611374,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.21952431240563042,
+    "cloud_db": 0.15792505035828044,
+    "rain_db": 0.3229594115837854,
+    "scintillation_db": 0.3572301565986296,
+    "total_db": 0.8185762721894138
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -79.17647864096571,
+    "longitude_deg": -64.9757452970488,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.25981373303421007,
+    "cloud_db": 0.13867963458114807,
+    "rain_db": 0.06671792024732108,
+    "scintillation_db": 0.09675252739299094,
+    "total_db": 0.4868582376724978
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -43.44420880076083,
+    "longitude_deg": 19.693803495354842,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 6.644414685856245,
+    "cloud_db": 25.701585861462895,
+    "rain_db": 47.293636071743904,
+    "scintillation_db": 3.1521725913757264,
+    "total_db": 79.70766548353112
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -66.18171108953338,
+    "longitude_deg": 75.56084790331968,
+    "frequency_ghz": 23.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.4358983476140519,
+    "cloud_db": 0.18113594538584354,
+    "rain_db": 0.817744858998302,
+    "scintillation_db": 0.22119294648244242,
+    "total_db": 1.4589766344233763
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 62.84792656051786,
+    "longitude_deg": -144.5494420040515,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 164.45883566760054,
+    "cloud_db": 1.6100685634008614,
+    "rain_db": 13.091446237274738,
+    "scintillation_db": 0.23202496827032654,
+    "total_db": 179.16218130797725
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -13.696389031394347,
+    "longitude_deg": -134.41208897353445,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 2.72576469467606,
+    "cloud_db": 4.058289270553384,
+    "rain_db": 14.74195428055022,
+    "scintillation_db": 0.2718605632133586,
+    "total_db": 21.527973760279053
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -44.424764409921984,
+    "longitude_deg": 161.17947216871596,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.11720403642371004,
+    "cloud_db": 0.006109969728960435,
+    "rain_db": 0.0007799857123696528,
+    "scintillation_db": 0.2501344636755006,
+    "total_db": 0.36743337404065257
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 58.70778854412316,
+    "longitude_deg": 102.62802819023466,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 1276.7879247557541,
+    "cloud_db": 17.418938961971698,
+    "rain_db": 17.890739189537875,
+    "scintillation_db": 1.8483273656477612,
+    "total_db": 1312.1459462673404
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 55.25839221236646,
+    "longitude_deg": 65.19363042257419,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 1.758879467057862,
+    "cloud_db": 3.096768409373674,
+    "rain_db": 3.4802375611921907,
+    "scintillation_db": 0.6459886064560725,
+    "total_db": 8.367533552159465
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -65.96746390161657,
+    "longitude_deg": -175.62236746175563,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.05603752114398768,
+    "cloud_db": 0.07405134378355736,
+    "rain_db": 0.024767590591977882,
+    "scintillation_db": 0.08126318429704858,
+    "total_db": 0.18397847202841883
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 25.8456226080949,
+    "longitude_deg": -106.87883966036773,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 12.669448448263433,
+    "cloud_db": 37.86278401603381,
+    "rain_db": 22.887573655186152,
+    "scintillation_db": 4.774600256277348,
+    "total_db": 73.60714421031533
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -0.24149856151143467,
+    "longitude_deg": -25.961030200628613,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.13144292462196341,
+    "cloud_db": 0.02738797240717477,
+    "rain_db": 0.0014786180547630876,
+    "scintillation_db": 0.31420936498549346,
+    "total_db": 0.4469754983595797
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 24.926318594796882,
+    "longitude_deg": -58.66268875265081,
+    "frequency_ghz": 38.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 1.0970185560119923,
+    "cloud_db": 3.6992838263788235,
+    "rain_db": 15.480020991916437,
+    "scintillation_db": 0.39676911597594033,
+    "total_db": 20.280426987374657
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 17.08697178315917,
+    "longitude_deg": -155.8257059239409,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 36.934298153579,
+    "cloud_db": 66.43670824894005,
+    "rain_db": 242.64212826275772,
+    "scintillation_db": 17.315292749271787,
+    "total_db": 346.4977755575159
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -74.21846329433316,
+    "longitude_deg": -29.570495508935068,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 781.4319281438891,
+    "cloud_db": 2.1772193689397925,
+    "rain_db": 13.855674220695146,
+    "scintillation_db": 1.565863662390854,
+    "total_db": 797.5411058344403
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -39.26338206188977,
+    "longitude_deg": -57.16635828402245,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.06094622151103,
+    "cloud_db": 0.00339868574206897,
+    "rain_db": 0.002184106059626572,
+    "scintillation_db": 0.15555030093381833,
+    "total_db": 0.216596675043625
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -21.560736642196666,
+    "longitude_deg": 44.58073131231032,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 199.95718845051934,
+    "cloud_db": 10.08166101185338,
+    "rain_db": 23.65191315788318,
+    "scintillation_db": 0.3707440284718542,
+    "total_db": 233.6927998633834
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -1.8207244158778337,
+    "longitude_deg": -55.66810263069033,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.11708086235925509,
+    "cloud_db": 0.012502615050670862,
+    "rain_db": 0.0003964265863633606,
+    "scintillation_db": 0.24557422898275263,
+    "total_db": 0.36299362578488
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 42.30663322573247,
+    "longitude_deg": -102.44239294617454,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.664067446304848,
+    "cloud_db": 1.065170820262864,
+    "rain_db": 5.544805479801478,
+    "scintillation_db": 2.5968504545249114,
+    "total_db": 7.765857289054247
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 18.230366775731923,
+    "longitude_deg": -63.49566580363944,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.823916097078164,
+    "cloud_db": 1.7558523837151676,
+    "rain_db": 6.455894303369494,
+    "scintillation_db": 0.37231814299646926,
+    "total_db": 9.044098847628803
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -65.22166923881127,
+    "longitude_deg": 175.18122976669065,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.030921570433668766,
+    "cloud_db": 0.0007254026378339892,
+    "rain_db": 2.8762898211524076e-06,
+    "scintillation_db": 0.0183727678579044,
+    "total_db": 0.04930876676581553
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -67.91515012901641,
+    "longitude_deg": 125.36230098332794,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 1.3588053985334605,
+    "cloud_db": 0.8654425188691179,
+    "rain_db": 0.2568364413491901,
+    "scintillation_db": 0.5321139252686218,
+    "total_db": 2.600842150813145
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -18.165571877453914,
+    "longitude_deg": 7.479816184980791,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 9.511172167236385,
+    "cloud_db": 6.265768348693933,
+    "rain_db": 27.719296109120208,
+    "scintillation_db": 2.91557745077768,
+    "total_db": 43.62107099548366
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -39.03989666753966,
+    "longitude_deg": -103.04342277736116,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 19.764835920603826,
+    "cloud_db": 47.943039968000065,
+    "rain_db": 18.48719898375642,
+    "scintillation_db": 3.306135619892095,
+    "total_db": 86.2772947529503
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 40.107970255164815,
+    "longitude_deg": 116.28918769415793,
+    "frequency_ghz": 14.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.33797237486572285,
+    "cloud_db": 0.8187045301442101,
+    "rain_db": 1.0273891282977679,
+    "scintillation_db": 0.2128761895930263,
+    "total_db": 2.196299059772156
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 50.581742470923245,
+    "longitude_deg": 150.17370043437876,
+    "frequency_ghz": 14.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.12995449132453987,
+    "cloud_db": 0.3830961141910566,
+    "rain_db": 0.15100792297082385,
+    "scintillation_db": 0.0682942291902196,
+    "total_db": 0.6684071115738109
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 74.56469907203163,
+    "longitude_deg": 48.920081265915655,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.060026441427955185,
+    "cloud_db": 0.0019609889370159335,
+    "rain_db": 9.352402578965764e-06,
+    "scintillation_db": 0.04052634654292621,
+    "total_db": 0.10060065749076857
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -6.523016272909416,
+    "longitude_deg": 164.13333348388852,
+    "frequency_ghz": 14.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.2773019766273787,
+    "cloud_db": 0.9929176991333476,
+    "rain_db": 4.65664716756031,
+    "scintillation_db": 0.37535322048886177,
+    "total_db": 5.939322218829863
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -76.48950097760856,
+    "longitude_deg": 116.69147561475751,
+    "frequency_ghz": 1.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.018123738785381725,
+    "cloud_db": 0.0,
+    "rain_db": 4.73373730605618e-17,
+    "scintillation_db": 0.019189130868839596,
+    "total_db": 0.03731286965422132
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -79.94678484384322,
+    "longitude_deg": 159.9687352587498,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.09295252694422904,
+    "cloud_db": 0.0004364926440214763,
+    "rain_db": 0.002910074617812231,
+    "scintillation_db": 0.04284674794547793,
+    "total_db": 0.1359297688513279
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -43.39001219256084,
+    "longitude_deg": -33.67232603693839,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 2.643352331519896,
+    "cloud_db": 5.931212986485098,
+    "rain_db": 40.76195582612172,
+    "scintillation_db": 0.3026743126996086,
+    "total_db": 49.33750213106295
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 31.63606685710421,
+    "longitude_deg": 130.50449830144186,
+    "frequency_ghz": 4.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.3084062083245153,
+    "cloud_db": 0.3822570598148353,
+    "rain_db": 0.5784465451438086,
+    "scintillation_db": 1.4676969102524025,
+    "total_db": 2.0625685830620943
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 11.6765504449572,
+    "longitude_deg": 120.53252393075638,
+    "frequency_ghz": 4.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.17240371332314522,
+    "cloud_db": 0.22781965124798467,
+    "rain_db": 0.06576154686379565,
+    "scintillation_db": 0.5708468316442209,
+    "total_db": 0.8143196152004814
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -68.68692647174107,
+    "longitude_deg": 55.467767375909176,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 2.8978377573314114,
+    "cloud_db": 0.0374910134520579,
+    "rain_db": 0.3972967644252323,
+    "scintillation_db": 3.416141988214347,
+    "total_db": 6.341537293503599
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -22.315827834921855,
+    "longitude_deg": 11.632114348511976,
+    "frequency_ghz": 6.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.048637907640377495,
+    "cloud_db": 0.011746752026704273,
+    "rain_db": 0.006141861468835718,
+    "scintillation_db": 0.11602509093812538,
+    "total_db": 0.16603392213828572
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -66.9261191469133,
+    "longitude_deg": 148.78002739484293,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 2.7862198186549794,
+    "cloud_db": 3.912943675071568,
+    "rain_db": 1.5184403136043125,
+    "scintillation_db": 1.2937872320375956,
+    "total_db": 8.369571628654796
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -78.34402124111763,
+    "longitude_deg": 30.61399125044423,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.025035076741501447,
+    "cloud_db": 0.0,
+    "rain_db": 2.7186219215264362e-14,
+    "scintillation_db": 0.10245259006932877,
+    "total_db": 0.12748766681083024
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -78.59204165325392,
+    "longitude_deg": -42.89927504739509,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.394193376137715,
+    "cloud_db": 0.005144491806257617,
+    "rain_db": 0.004251525870572538,
+    "scintillation_db": 0.8541753100643508,
+    "total_db": 1.2484203632270443
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 8.894939638809348,
+    "longitude_deg": 11.488767175374335,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.6626616522990718,
+    "cloud_db": 1.2294769914305475,
+    "rain_db": 11.91409824908445,
+    "scintillation_db": 0.45491435669214036,
+    "total_db": 13.814107092820182
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -43.41239934836232,
+    "longitude_deg": -85.93350603828121,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 3.5878236735366493,
+    "cloud_db": 7.678378937821692,
+    "rain_db": 4.8717849186688715,
+    "scintillation_db": 0.45509152520777363,
+    "total_db": 16.14623603820592
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -16.138600105457343,
+    "longitude_deg": 99.88677859916248,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.05191508847240945,
+    "cloud_db": 0.01925822257199058,
+    "rain_db": 0.005824870855318608,
+    "scintillation_db": 0.16760270368054947,
+    "total_db": 0.22138434189884426
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -68.95470068663164,
+    "longitude_deg": -6.497680758753432,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.03826889800655857,
+    "cloud_db": 0.0008350658871076192,
+    "rain_db": 1.5651394014193837e-05,
+    "scintillation_db": 0.02662057268019874,
+    "total_db": 0.06490306046221207
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 54.49796839008292,
+    "longitude_deg": 96.72427523472652,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.8915679804527793,
+    "cloud_db": 2.7296403256279467,
+    "rain_db": 10.043446197652596,
+    "scintillation_db": 0.5047513299141758,
+    "total_db": 13.674623688547818
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -51.426644669323835,
+    "longitude_deg": -108.6667184443231,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.5481802608236711,
+    "cloud_db": 1.5676866658379494,
+    "rain_db": 3.2036563910809144,
+    "scintillation_db": 0.339497838738027,
+    "total_db": 5.331586301430683
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -67.9420277130211,
+    "longitude_deg": 68.26906893971949,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.5419047936211193,
+    "cloud_db": 0.5518242793485406,
+    "rain_db": 2.0526035741017297,
+    "scintillation_db": 0.1155239321502841,
+    "total_db": 3.148893520625332
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -39.26209434810614,
+    "longitude_deg": 177.82949695131413,
+    "frequency_ghz": 50.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 1.973165992356238,
+    "cloud_db": 3.2781204733696616,
+    "rain_db": 26.00563820928757,
+    "scintillation_db": 0.44119266255772205,
+    "total_db": 31.26024801753583
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -6.289399858493681,
+    "longitude_deg": 50.115758521281606,
+    "frequency_ghz": 80.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 21.29038998218142,
+    "cloud_db": 79.98504373918219,
+    "rain_db": 353.11279453459065,
+    "scintillation_db": 15.101751012391334,
+    "total_db": 454.6514408405336
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -65.48312934572549,
+    "longitude_deg": -126.88172953810758,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.0384329764445961,
+    "cloud_db": 0.002204263767244876,
+    "rain_db": 1.780966508664488e-05,
+    "scintillation_db": 0.033216722379036806,
+    "total_db": 0.0717239400224903
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 37.45459576555517,
+    "longitude_deg": -22.504279441138294,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.5976137433257332,
+    "cloud_db": 1.2721523089826556,
+    "rain_db": 9.631207606528749,
+    "scintillation_db": 0.37759280833522396,
+    "total_db": 11.50750988289037
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 36.66264004572075,
+    "longitude_deg": 171.58897348005172,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 75.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.5919826873748059,
+    "cloud_db": 1.0761175918116883,
+    "rain_db": 1.8847935253962877,
+    "scintillation_db": 0.18416750741322604,
+    "total_db": 3.558615848854766
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -5.11982577755866,
+    "longitude_deg": -179.68348581562157,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.11610882410895959,
+    "cloud_db": 0.4023023971061381,
+    "rain_db": 4.599955699966023,
+    "scintillation_db": 0.29017370727492753,
+    "total_db": 5.126776129979274
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 65.72181182857457,
+    "longitude_deg": 10.883142428200784,
+    "frequency_ghz": 12.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.07784867060674817,
+    "cloud_db": 0.13163448974391861,
+    "rain_db": 1.41735894821274,
+    "scintillation_db": 0.22033291996541424,
+    "total_db": 1.642434004314461
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 48.06418783521258,
+    "longitude_deg": 129.08747226974413,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 5.988730100348883,
+    "cloud_db": 17.108765648841022,
+    "rain_db": 15.01460020028079,
+    "scintillation_db": 2.538355847368014,
+    "total_db": 38.2122290395453
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 68.77874676542422,
+    "longitude_deg": -35.34137365568699,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 1.4018991947593864,
+    "cloud_db": 1.2150974145184337,
+    "rain_db": 4.1477574030707105,
+    "scintillation_db": 2.0859415208139316,
+    "total_db": 7.1561466540536625
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -43.86660999425126,
+    "longitude_deg": -133.56186692620236,
+    "frequency_ghz": 4.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.4656512026562311,
+    "cloud_db": 0.3222728077851141,
+    "rain_db": 0.020689562464736754,
+    "scintillation_db": 1.274276614833487,
+    "total_db": 1.7852739057493867
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 67.0116643759533,
+    "longitude_deg": 137.02095659148944,
+    "frequency_ghz": 2.2,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.12303207730714093,
+    "cloud_db": 0.015041016699668276,
+    "rain_db": 0.0002905344859801975,
+    "scintillation_db": 0.11020908308276325,
+    "total_db": 0.23430246175736907
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 36.99108588133002,
+    "longitude_deg": -4.109509180683489,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 3.3302374736785927,
+    "cloud_db": 6.511063837277152,
+    "rain_db": 26.80719872059212,
+    "scintillation_db": 6.692792352733907,
+    "total_db": 37.31405846767405
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -19.02268390466415,
+    "longitude_deg": -26.797523367918615,
+    "frequency_ghz": 4.0,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.08302361480931973,
+    "cloud_db": 0.02087844357271116,
+    "rain_db": 0.2145604178466521,
+    "scintillation_db": 0.5014832263055624,
+    "total_db": 0.6370244124010579
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -15.702956091758963,
+    "longitude_deg": -103.57770926928292,
+    "frequency_ghz": 90.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 7.469458976042216,
+    "cloud_db": 1.7764776097153774,
+    "rain_db": 133.7428396374391,
+    "scintillation_db": 4.042129481913976,
+    "total_db": 143.0490450422471
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 38.31386928529656,
+    "longitude_deg": -110.96865589153649,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 30.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.04677787246286615,
+    "cloud_db": 0.0021058805945848033,
+    "rain_db": 0.0030590588268863,
+    "scintillation_db": 0.12514611363140918,
+    "total_db": 0.1720305225596727
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -28.482385956848887,
+    "longitude_deg": 81.65648574236576,
+    "frequency_ghz": 1.575,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.0390089404762158,
+    "cloud_db": 0.0032354041929915415,
+    "rain_db": 0.0014045123200975354,
+    "scintillation_db": 0.09480009182494045,
+    "total_db": 0.13392251292644855
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 27.077827099623278,
+    "longitude_deg": 89.92980618866744,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.056334009703312565,
+    "cloud_db": 0.1899511718577875,
+    "rain_db": 0.5569801702763648,
+    "scintillation_db": 0.14387294389905458,
+    "total_db": 0.8169954678096811
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 7.258213519224398,
+    "longitude_deg": 31.227462354202572,
+    "frequency_ghz": 10.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 0.3188017533065239,
+    "cloud_db": 1.0321334278529208,
+    "rain_db": 8.727894323545392,
+    "scintillation_db": 1.4319161790761359,
+    "total_db": 10.183310137000321
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -8.182693941898123,
+    "longitude_deg": -39.025878987074634,
+    "frequency_ghz": 4.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.1,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.03745717650502825,
+    "cloud_db": 0.04422601470661935,
+    "rain_db": 0.038327076839117805,
+    "scintillation_db": 0.13198909919639093,
+    "total_db": 0.1931367680719179
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 44.74205552300472,
+    "longitude_deg": 132.078987039296,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 90.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 3.151912831746067,
+    "cloud_db": 7.110736282926261,
+    "rain_db": 13.120106747031269,
+    "scintillation_db": 0.23568273126855757,
+    "total_db": 23.384128628652725
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 32.526090820142485,
+    "longitude_deg": -135.049064166948,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 1.8577620764736986,
+    "cloud_db": 4.040925067652656,
+    "rain_db": 39.515003432919414,
+    "scintillation_db": 2.7911591391626893,
+    "total_db": 45.50303074201267
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 81.04519320757288,
+    "longitude_deg": -8.459184733606321,
+    "frequency_ghz": 6.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.304605618573968,
+    "cloud_db": 0.1583184416268484,
+    "rain_db": 0.20283481818160953,
+    "scintillation_db": 1.0360333350546123,
+    "total_db": 1.4017823356139616
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -10.135799630977743,
+    "longitude_deg": -148.33145832427255,
+    "frequency_ghz": 23.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 12.87368548431861,
+    "cloud_db": 10.137441480238332,
+    "rain_db": 33.440802103746606,
+    "scintillation_db": 3.3298285643423644,
+    "total_db": 56.57896059079786
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -44.15685401107917,
+    "longitude_deg": -86.42507902067837,
+    "frequency_ghz": 80.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 11.605026867921206,
+    "cloud_db": 46.43235464787114,
+    "rain_db": 63.62071761117453,
+    "scintillation_db": 6.43709477880113,
+    "total_db": 121.84619387392672
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -72.93683332903318,
+    "longitude_deg": 21.804993981780115,
+    "frequency_ghz": 60.0,
+    "elevation_deg": 15.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 638.768747312957,
+    "cloud_db": 0.0030591590848595977,
+    "rain_db": 2.1892314424738827e-09,
+    "scintillation_db": 0.7149461988166731,
+    "total_db": 639.4837000566192
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 56.36470976491256,
+    "longitude_deg": -111.64843665284354,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 2.4
+   },
+   "outputs": {
+    "gaseous_db": 0.41190256195827124,
+    "cloud_db": 0.8498110234467007,
+    "rain_db": 8.963208061597353,
+    "scintillation_db": 0.23302982256801988,
+    "total_db": 10.227688137328434
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -2.4911086521855736,
+    "longitude_deg": -11.459203113349758,
+    "frequency_ghz": 6.0,
+    "elevation_deg": 5.0,
+    "unavailability_percent": 0.05,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 0.621539983893711,
+    "cloud_db": 0.8015261011238959,
+    "rain_db": 6.217193621105824,
+    "scintillation_db": 4.4595476302407215,
+    "total_db": 8.937187379352592
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -82.07715394780146,
+    "longitude_deg": 162.8199235039379,
+    "frequency_ghz": 70.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 1.5398330514800027,
+    "cloud_db": 0.012428776610320087,
+    "rain_db": 0.048151206620917326,
+    "scintillation_db": 0.07061010092092057,
+    "total_db": 1.6328691773686037
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 33.64016643315583,
+    "longitude_deg": -60.80976979179627,
+    "frequency_ghz": 40.0,
+    "elevation_deg": 45.0,
+    "unavailability_percent": 0.5,
+    "antenna_diameter_m": 1.2
+   },
+   "outputs": {
+    "gaseous_db": 1.2372907248272937,
+    "cloud_db": 4.862830631252909,
+    "rain_db": 13.1435397250339,
+    "scintillation_db": 0.5439545155764671,
+    "total_db": 19.251875369575014
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": -37.87171215302607,
+    "longitude_deg": -65.3089212035631,
+    "frequency_ghz": 19.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 0.01,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 2.9086514070180334,
+    "cloud_db": 3.023822005609834,
+    "rain_db": 34.630049567313506,
+    "scintillation_db": 3.3969306174763756,
+    "total_db": 40.715438919978624
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 33.39365764130504,
+    "longitude_deg": -133.92292890041296,
+    "frequency_ghz": 6.0,
+    "elevation_deg": 60.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 4.5
+   },
+   "outputs": {
+    "gaseous_db": 0.05447362893738133,
+    "cloud_db": 0.05808602959544452,
+    "rain_db": 0.014776160693004848,
+    "scintillation_db": 0.09392937828823678,
+    "total_db": 0.17335014839873203
+   }
+  },
+  {
+   "inputs": {
+    "latitude_deg": 73.94044346793237,
+    "longitude_deg": 135.28215832197077,
+    "frequency_ghz": 29.0,
+    "elevation_deg": 8.0,
+    "unavailability_percent": 1.0,
+    "antenna_diameter_m": 0.6
+   },
+   "outputs": {
+    "gaseous_db": 2.5463836595379425,
+    "cloud_db": 4.7044979513595875,
+    "rain_db": 1.5114637715931518,
+    "scintillation_db": 1.0713399199324074,
+    "total_db": 8.853994091805804
+   }
+  }
+ ]
+}
